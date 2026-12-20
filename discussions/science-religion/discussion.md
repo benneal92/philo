@@ -300,46 +300,65 @@ These three thinkers together challenge a simple opposition between **science = 
 
 ## Icebreaker
 
-- What is exactly is happening when someone has a "spiritual experience"?
+- What is exactly is happening when someone has a "spiritual experience"? What does the word mean?
   - Is this a scientific question? Measurable? Repeatable?
   - Does it entail belief or suggest something metaphiscal?
+  - "How do we experience, interpret, and embody our relationship to existence?"
   - Does the word carry baggage? Is there another secular term?
+    - Existentialism
+    - Spiritual Naturalism
+    - Purposefulness, connection, transcendence, awe
+    - Inner development and transformation
+  - If spirituality is about meaning and orientation rather than belief in the supernatural, then both atheists and religious believers may be "spiritual", albeit in different ways.
 
 ## Part I: Spirituality, Meaning, and the Human Condition
 
 **Key ideas**
 
-* **Spirituality**
+* **Defining Spirituality**
 
-  * **Belief Content**
+  * How we experience, interpret, and orient ourselves toward existence.
+  * The lived, existential dimension of our beliefs and values.
+  * May involve meaning, awe, connection, transcendence, or personal transformation.
+  * Does spirituality require belief in something supernatural?
+* **Worldview, Ethics, and Spirituality**
 
-    * ***Descriptive*** - The way things are
-      * e.g. Idealism, physicalism, etc
-      * is primarily a set of beliefs about reality
-    * ***Prescriptive*** - The way things should be
-      * Ethics, Politics, Ecology, etc
-  * **Spirituality**
+  * **Worldview** - Beliefs about reality and how things are.
+  * **Ethics** - Beliefs about what is good, valuable, and how we ought to act.
+  * **Spirituality** - How we interpret, experience, and embody these beliefs in our lives.
+  * Spiritual experiences can also reshape our worldview and values.
+  * Spirituality as the synthesis of belief, interpretation, and lived experience.
+* **Secular Alternatives to Spirituality**
 
-    * Subjective, experiential, and existential
+  * **Existential Orientation** - How we understand our place in existence and relate to life's fundamental questions.
+  * **Meaning-Making** - How we create or discover significance in our experiences.
+  * **Art of Living** - Cultivating a way of life guided by reflection, wisdom, and values.
+  * **Self-Cultivation** - Deliberately developing character, awareness, and ways of being.
+  * **Self-Transcendence** - Moving beyond individual concerns toward something greater than oneself.
+  * Are these different names for spirituality, or genuinely different concepts?
+* **Secular Forms of Spirituality**
 
-      * Meaning, wonder, purpose, and connection
-      * An orientation or mode of engagement
-    * Relation to belief content
+  * **Secular Humanism** - Meaning and morality grounded in human experience, relationships, and flourishing.
+  * **Existentialism** - Confronting freedom, mortality, and meaning without necessarily appealing to divine authority.
+  * **Spiritual Naturalism** - Finding awe, reverence, and belonging within the natural world.
+  * **Secular Buddhism** - Cultivating awareness, compassion, and freedom from suffering without requiring supernatural beliefs.
+  * **Stoicism** - Cultivating virtue, wisdom, and acceptance through philosophical practice.
+  * **Secular Mysticism** - Experiencing unity or transcendence without interpreting it as evidence of supernatural reality. [[americanhumanist.org]](https://americanhumanist.org/humanism/humanist-manifesto-iii/), [[mdpi.com]](https://www.mdpi.com/2077-1444/13/7/650)
+* **Transcendence and the Sacred**
 
-      * **Interpetive** - Synthesizing the belief content
-      * **Generative** - Changes the belief content
-  * **Philosophy**
+  * **Supernatural Transcendence** - Encountering something beyond the natural world.
+  * **Self-Transcendence** - Moving beyond one's ordinary sense of self.
+  * **Immanent Transcendence** - Finding profound significance within ordinary existence.
+  * **The Sacred** - Something regarded as possessing extraordinary significance or value.
+  * Can nature, art, love, or humanity be sacred without being supernatural?
+* **Spiritual Experience and Interpretation**
 
-    * Relation to belief content
-      * Examines, critiques, and creates Belief Content
-      * Seeks *coherence* Believe Content and Experience
-* **Science**
-
-  * **Psychology**
-
-    * *What is happening in the mind?*
-    * Methodological Naturalism - Assumes biological processes onfolding
-* **Link to the icebreaker:** If spirituality is about meaning and orientation rather than belief in the supernatural, then both atheists and religious believers may be spiritual, albeit in different ways.
+  * Experiences of awe, unity, wonder, and connection.
+  * **Psychological Explanation** - How an experience arises and affects us.
+  * **Spiritual Interpretation** - What the experience means and how it transforms our relationship to life.
+  * **Religious Interpretation** - Understanding an experience in relation to divine or transcendent reality.
+  * The same experience can be interpreted through different frameworks.
+  * Does explaining an experience scientifically diminish its spiritual significance?
 
 **Key positions**
 
@@ -349,6 +368,14 @@ These three thinkers together challenge a simple opposition between **science = 
 * **Charles Taylor:** Even in a secular age, people continue to search for meaning, fullness, and forms of transcendence.
 * **Friedrich Nietzsche:** The decline of traditional religion raises the question of where meaning and value come from if they are no longer grounded in God.
 * **Abraham Maslow:** Experiences of awe, unity, beauty, and self-transcendence can occur without religious belief and may be central to human flourishing.
+* **Secular Humanism:**
+
+  * Human flourishing, compassion, and reason provide foundations for meaningful living.
+  * Wonder, purpose, and ethical commitment do not require supernatural beliefs. [[americanhumanist.org]](https://americanhumanist.org/humanism/humanist-manifesto-iii/)
+* **Richard H. Jones (secular mysticism):**
+
+  * Mystical experiences can be understood within a naturalistic worldview.
+  * Such experiences raise questions about consciousness, transcendence, and the meaning of life without requiring supernatural explanations. [[mdpi.com]](https://www.mdpi.com/2077-1444/13/7/650)
 
 **Beyond the book**
 
@@ -363,8 +390,85 @@ These three thinkers together challenge a simple opposition between **science = 
 * Can a purely material universe still provide a basis for wonder, awe, and transcendence?
 * Can someone live an ethical life without any spiritual orientation?
 * If spirituality is about how we orient ourselves toward what matters most, does everyone have a spirituality whether they recognize it or not?
+* **Defining Spirituality**
 
-## Part II: The Two-Storied Universe
+  * What makes an experience spiritual rather than merely emotional, psychological, or philosophical?
+  * Is spirituality something everyone possesses, or does it require a particular attitude toward life?
+  * Can someone be entirely secular and non-spiritual while still living a deeply meaningful life?
+* **Spirituality and Secularism**
+
+  * Can an atheist and a religious person have fundamentally similar spiritual experiences?
+  * Is secular spirituality genuinely spirituality, or are we stretching the meaning of the word?
+  * Does spirituality lose something important when separated from religion?
+* **Meaning and Interpretation**
+
+  * Do we discover meaning in existence, or do we create it?
+  * Can something be sacred simply because we treat it as sacred?
+  * Does understanding the psychological causes of awe, love, or transcendence make those experiences any less meaningful?
+* **Living Spiritually**
+
+  * Is spirituality primarily about what we believe, what we experience, or how we live?
+  * Can someone have a rich intellectual and ethical life without spirituality?
+  * Is spirituality best understood as a set of beliefs, a kind of experience, or an ongoing process of personal transformation?
+
+## Part II: Rational and Extra-Rational Ways of Understanding
+
+**Key ideas**
+
+* **Rational and Extra-Rational Understanding**
+  * **Rational** - Understanding through logic, evidence, concepts, and reasoned justification.
+  * **Extra-Rational** - Understanding through emotion, intuition, imagination, and lived experience.
+  * **Irrational** - Contrary to reason, rather than simply operating beyond explicit reasoning.
+  * Extra-rational does not necessarily mean irrational or supernatural.
+  * Are reason and emotion competing ways of understanding, or complementary ones?
+* **Propositional vs. Non-Propositional Knowledge**
+  * **Propositional Knowledge** - Knowledge expressible as statements that can be true or false.
+    * For example, knowing that grief is a response to loss.
+  * **Non-Propositional Understanding** - Understanding that cannot be fully expressed through factual statements.
+    * For example, understanding grief through music, poetry, or personal experience.
+  * **Tacit Knowledge** - Knowledge we possess but cannot completely articulate.
+  * Can something communicate genuine insight without making a factual claim? [[minnstate....sbooks.pub]](https://minnstate.pressbooks.pub/philosophyandthearts/chapter/unit-5/), [[philpapers.org]](https://philpapers.org/rec/POLTTD-4)
+* **Art as a Way of Understanding**
+  * Art communicates through emotion, metaphor, symbolism, and sensory experience.
+  * A painting or symphony may convey insight that cannot be reduced to a proposition.
+  * **Aesthetic Cognitivism** - Art can contribute to knowledge or understanding, not merely pleasure.
+  * Art may transform how we perceive reality rather than simply provide information about it.
+  * Does art reveal truths or merely produce powerful subjective experiences? [[minnstate....sbooks.pub]](https://minnstate.pressbooks.pub/philosophyandthearts/chapter/unit-5/)
+* **Spirituality and Experience**
+  * Spirituality may involve understanding existence through experience rather than explicit doctrines.
+  * Awe, wonder, and transcendence can shape our interpretation of reality.
+  * An experience can be meaningful without establishing a factual claim about the universe.
+  * **Explanation vs. Significance** - Understanding what causes an experience differs from understanding what it means.
+  * Does spirituality provide knowledge, or does it primarily transform our relationship to what we already know?
+
+**Key positions**
+
+* **Michael Polanyi:**
+  * We can know more than we can explicitly communicate.
+  * Tacit knowledge challenges the idea that all understanding can be reduced to statements and formal reasoning. [[philpapers.org]](https://philpapers.org/rec/POLTTD-4)
+* **John Dewey:**
+  * Art is an intensified form of ordinary human experience.
+  * Artistic expression brings together emotion, perception, and meaning in ways that abstract reasoning alone may not capture. [[ebsco.com]](https://www.ebsco.com/research-starters/literature-and-writing/art-experience-john-dewey/)
+* **Aristotle:**
+  * Art can contribute to our understanding of human action and experience.
+  * Artistic representation may reveal general insights through particular situations. [[minnstate....sbooks.pub]](https://minnstate.pressbooks.pub/philosophyandthearts/chapter/unit-5/)
+
+**Open questions**
+
+* **Reason and Experience**
+  * Are there truths that can be experienced but cannot be adequately expressed through language?
+  * Is intuition a legitimate source of understanding, or must it eventually be justified through reason?
+  * Can something be meaningful without being rationally defensible?
+* **Art and Knowledge**
+  * Can music or art communicate something true that cannot be expressed in words?
+  * If two people interpret the same artwork differently, can both interpretations be valid?
+  * Is experiencing something fundamentally different from understanding it intellectually?
+* **Spirituality**
+  * Can spiritual experiences provide genuine insight without revealing supernatural truths?
+  * Does reducing a spiritual experience to its psychological causes overlook something important?
+  * Where should we draw the line between respecting subjective experience and accepting unsupported claims about reality?
+
+## Part III: The Two-Storied Universe
 
 **Key ideas**
 
@@ -391,8 +495,8 @@ These three thinkers together challenge a simple opposition between **science = 
 * **Faith and Justification**
 
   * **Evidentialism** - Beliefs should be proportionate to evidence.
-  * Fideism - Faith need not depend on rational justification.
-  * Religious Experience - Personal experience as evidence for belief.
+  * **Fideism** - Faith need not depend on rational justification.
+  * **Religious Experience** - Personal experience as evidence for belief.
   * Private experience vs publicly verifiable evidence.
 * **Miracles**
 
@@ -428,7 +532,7 @@ These three thinkers together challenge a simple opposition between **science = 
 
 ---
 
-## Part III: The Cosmos
+## Part V: The Cosmos
 
 **Key ideas**
 
@@ -514,7 +618,7 @@ These three thinkers together challenge a simple opposition between **science = 
 
 ---
 
-## Part IV: Life
+## Part VI: Life
 
 **Key ideas**
 
@@ -564,7 +668,7 @@ These three thinkers together challenge a simple opposition between **science = 
 
 ---
 
-## Part V: Perspectives on Nature and Humanity
+## Part VII: Perspectives on Nature and Humanity
 
 **Key ideas**
 
