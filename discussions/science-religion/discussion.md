@@ -300,19 +300,10 @@ These three thinkers together challenge a simple opposition between **science = 
 
 ## Icebreaker
 
-- Can an atheist and a religious individual both be spiritual?
-- What is
-  - World view
-  - Ethics
-  - Spirituality
-- Is the word spirital vs psychological a semantic differance rather than substantive one?
-  * "The universe contains only matter and energy." → worldview.
-  * "I want to cultivate a ***sense of wonder*** and **connection** within that universe." → spiritual orientation.
-  * What does spiritual mean?
-    * If it signifies meaning making or situatedness then it is basically unavoidable
-    * It might suggests something mysterious or transcendent
-  * Ethics vs Spirituality
-    * Ethics is a way of behavior
+- What is exactly is happening when someone has a "spiritual experience"?
+  - Is this a scientific question? Measurable? Repeatable?
+  - Does it entail belief or suggest something metaphiscal?
+  - Does the word carry baggage? Is there another secular term?
 
 ## Part I: Spirituality, Meaning, and the Human Condition
 
@@ -348,7 +339,6 @@ These three thinkers together challenge a simple opposition between **science = 
 
     * *What is happening in the mind?*
     * Methodological Naturalism - Assumes biological processes onfolding
-  * 
 * **Link to the icebreaker:** If spirituality is about meaning and orientation rather than belief in the supernatural, then both atheists and religious believers may be spiritual, albeit in different ways.
 
 **Key positions**
@@ -381,28 +371,35 @@ These three thinkers together challenge a simple opposition between **science = 
 * **Orders**
 
   * Different dimensions of reality
+
     * The Scientific - Immament order
-    * The Spiritual or Religious - Transcendent order
-  * Protects religious claims from scrutin
-* **Evidence**
+    * The Religious - Transcendent order
+  * Protects religious claims from scrutiny
+  * Religious claims about reality may cross these boundaries.
+* **Naturalism**
 
-  * Scientific explanations comes from
-    * Observation
-    * Prediction
-    * Falsifiability
-    * Metaphysical assumptions and Reason
-  * Spiritual or Religious explanation tends to comes from
-    * Lived Experience
-    * Interpretation and Reflection
-    * Faith and Reason
-    * Tradition
-    * Revelation
-* **God of the gaps**
+  * **Methodological Naturalism** - Science seeks natural explanations without denying the supernatural.
+  * **Metaphysical Naturalism** - Only the natural world exists.
+    **Scientism** - Science is the only or most authoritative path to knowledge.
+* **Kinds of Explanation**
 
-  * Divine explanations retreat as scientific knowledge expands.
-* **Interaction between Orders**
+  * **Causal** - How something happens.
+  * **Normative** - What ought to happen.
+  * **Teleological** - What purpose something serves.
+  * **Interpretive** - What something means.
+  * Different explanations may describe the same reality.
+* **Faith and Justification**
 
-  * Greatest conflict exists with "miracles"
+  * **Evidentialism** - Beliefs should be proportionate to evidence.
+  * Fideism - Faith need not depend on rational justification.
+  * Religious Experience - Personal experience as evidence for belief.
+  * Private experience vs publicly verifiable evidence.
+* **Miracles**
+
+  * Supernatural intervention vs unexplained natural phenomena.
+  * Divine action through nature vs violations of natural laws.
+  * Literal vs symbolic interpretations.
+* Transcendence vs Immenance
 
 **Key positions**
 
@@ -435,23 +432,47 @@ These three thinkers together challenge a simple opposition between **science = 
 
 **Key ideas**
 
-* **The Big Bang & Origins**
-  * The universe appears to have a beginning, raising the question:
-    * *Why is there something rather than nothing?*
-  * Transcendent Cause
-  * Debate if reality ultimately requires an explanation beyond itself
+* **The Principle of Sufficient Reason**
+
+  * Everything that exists has a reason or explanation for its existence.
+  * Does the universe itself require an explanation?
+  * Could the universe simply be a brute fact?
+* **Origins and Causation**
+
+  * The Big Bang describes the universe's early expansion, not necessarily its ultimate origin.
+  * **First Cause** - Does everything that exists require a cause?
+  * **Necessary vs. Contingent Existence** - Could reality exist necessarily, or does it require an explanation?
+  * **Infinite Regress** - Must explanations ultimately terminate somewhere?
+  * Does causation make sense outside of time?
 * **Fine-Tuning & Design**
+
   * Purpose or intelligence behind the cosmos
   * The laws and constants of nature seem remarkably suited for complex life and consciousness
   * Possible Observational bias
     * Chance, necessity, or multiverse
-* **Quantum Reality**
-  * Quantum physics challenges ordinary ideas of causation, objects, and observation.
-  * Metaphysical and Spiritual Truths vs more physics of the natural
-  * nature appears to have both determined and random
-* **Wonder & Awe**
-  * Experiences of awe, beauty, and transcendence often motivate religious and philosophical reflection.
-  * Deeper reality or human psychology.
+* **Anthropic Principle**
+
+  * We can only observe a universe compatible with our existence.
+  * **Observation Selection** - Our existence influences what we can observe.
+  * **Multiverse** - Many universes could explain apparent fine-tuning.
+  * Does apparent design imply intentional design?
+* **Laws of Nature**
+
+  * Do physical laws describe reality or govern it?
+  * Why do the laws of nature exist?
+  * Could the laws themselves have been different?
+  * Mathematical order vs intentional design.
+* **Quantum Interpretations**
+
+  * Quantum mechanics predicts outcomes without settling every question about underlying reality.
+  * **Indeterminism** - Some events may be fundamentally probabilistic.
+  * **Measurement Problem** - How do definite outcomes arise from quantum descriptions?
+  * Does observation require consciousness?
+* **Cosmic Significance**
+
+  * **Copernican Principle** - Humanity occupies no privileged cosmic position.
+  * The universe's vastness challenges anthropocentric interpretations.
+  * Physical insignificance vs existential significance.
 
 **Key positions**
 
